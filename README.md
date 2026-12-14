@@ -2,10 +2,11 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+##  About Me
+Normal Student Of silver Oak University
 
-## 📊 GitHub Stats & Trophies
+
+##  GitHub Stats & Trophies
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=indexzo"><img src="https://www.gitskins.com/api/section/stats?username=indexzo&theme=github-dark&mode=dark" alt="indexzo's GitHub Stats" width="49%" /></a>
   <img src="https://streak-stats.demolab.com/?user=indexzo&theme=nightowl&hide_border=true&cache_seconds=86400" alt="indexzo's GitHub Streak" width="49%" />
@@ -21,7 +22,7 @@
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=indexzo&theme=github-dark&mode=dark" alt="indexzo's Activity Graph" />
 </p>
 
-## 🛠️ Languages & Tools
+##  Languages & Tools I used
 
 > ## Programming Languages
 <p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
